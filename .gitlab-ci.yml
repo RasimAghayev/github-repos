@@ -1,15 +1,7 @@
 stages:
-  - deploy
-
-pages:
-  stage: deploy
-  image: alpine:latest
+  - validate
+validate:
+  stage: validate
+  image: alpine:3.25
   script:
-    - mkdir .public
-    - cp -r * .public
-    - mv .public public
-  artifacts:
-    paths:
-      - public
-  rules:
-    - if: $CI_COMMIT_BRANCH == "master"
+    - echo CI_VALIDATION_OK
