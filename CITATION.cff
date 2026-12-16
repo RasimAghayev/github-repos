@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "github-repos"
+abstract: "A small static GitHub Pages site that lists the owner's public repositories, fetched client-side from the GitHub REST API."
+type: software
+authors:
+  - family-names: "Aghayev"
+    given-names: "Rasim"
+repository-code: "https://github.com/RasimAghayev/github-repos"
+version: "0.1.0"
+date-released: "2026-12-15"
+keywords: []
